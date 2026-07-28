@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cat Reminder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="controls-wrapper">
+    <div id="pixel-pet" class="pixel-pet resting">
+      <div id="speech-bubbles" class="speech-bubbles"></div>
+      <span id="pet-avatar"><img src="cat-moveupdown.webp" alt="Cat Pet" /></span>
+    </div>
+
+    <div id="controls-panel" class="controls-panel collapsed">
+      <div class="panel-header" id="cat-panel-header" title="Drag to move panel">
+        <span class="drag-handle">⋮⋮</span>
+        <h3>Reminder</h3>
+        <span id="collapse-icon" class="collapse-icon">▼</span>
+      </div>
+
+      <div id="panel-content" class="panel-content">
+        <div class="button-group">
+          <button id="toggle-movement-btn" class="btn action-btn">🐾 Cat Move</button>
+        </div>
+
+        <div class="reminder-input-container">
+          <input type="text" id="reminder-input" placeholder="Add reminder" maxlength="100" />
+          <button class="btn add-btn" id="add-reminder-btn">Add</button>
+        </div>
+
+        <div id="reminders-list" class="reminders-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

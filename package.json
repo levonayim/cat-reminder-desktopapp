@@ -1,0 +1,61 @@
+{
+  "name": "cat-reminder-desktop",
+  "version": "1.0.0",
+  "description": "Desktop Cat Companion Widget",
+  "main": "main.js",
+  "scripts": {
+  "start": "electron .",
+  "dist": "electron-builder -mw",
+  "dist:mac": "electron-builder -m",
+  "dist:win": "electron-builder -w"
+},
+  "type": "commonjs",
+  "build": {
+    "appId": "com.catcompanion.desktop",
+    "productName": "Reminder Cat",
+    "directories": {
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "style.css",
+      "script.js",
+      "cat-moveupdown.webp"
+    ],
+    "mac": {
+      "category": "public.app-category.utilities",
+      "icon": "build/icon.png",
+      "target": [
+        "dmg"
+      ]
+    },
+    "dmg": {
+      "icon": "build/icon.png",
+      "iconSize": 100,
+      "contents": [
+        {
+          "x": 140,
+          "y": 180,
+          "type": "file"
+        },
+        {
+          "x": 400,
+          "y": 180,
+          "type": "link",
+          "path": "/Applications"
+        }
+      ]
+    },
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        "nsis"
+      ]
+    }
+  },
+  "devDependencies": {
+    "electron": "^43.2.0",
+    "electron-builder": "^26.15.3"
+  }
+}
